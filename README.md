@@ -8,7 +8,7 @@ My purpose in writing this software was to get hands-on practice with the parts 
 
 {Add a short sentence here about what you focus on in the video, such as type annotations, interfaces, and async/await.}
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/ojFxttTDVdI)
 
 # Development Environment
 
@@ -19,7 +19,7 @@ The program is written in TypeScript (version 5) and compiles to JavaScript. The
 To run it:
 
 1. Install Node.js (LTS version).
-2. In the project folder, run `npm install`.
+2. In the project folder, in a command prompt window, run `npm install`.
 3. Run `npm start`, which compiles `src/index.ts` into the `dist` folder and runs it.
 
 # Useful Websites
